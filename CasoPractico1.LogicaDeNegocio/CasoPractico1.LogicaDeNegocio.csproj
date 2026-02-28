@@ -46,6 +46,7 @@
     <Compile Include="Citas\ListarCitas\ListarCitasLN.cs" />
     <Compile Include="Citas\ListarServiciosCitas\ListarServiciosCitasLN.cs" />
     <Compile Include="Citas\ObtenerCitasPorIdLN.cs" />
+    <Compile Include="Citas\ReservaAdministrativa\ReservaAdministrativaLN.cs" />
     <Compile Include="General\Fecha.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Servicios\ActualizarServicios\ActualizarServiciosLN.cs" />
